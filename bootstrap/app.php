@@ -21,4 +21,5 @@ $app->singleton(
     App\Exceptions\Handler::class
 );
 
+
 return $app;

@@ -60,9 +60,11 @@ class DatabaseSeeder extends Seeder
         LokasiSekolah::create([
             'nama_sekolah' => 'SMA Negeri 1 Contoh',
             'alamat' => 'Jl. Pendidikan No. 1, Jakarta',
-            'latitude' => -6.200000,
-            'longitude' => 106.816666,
-            'radius' => 100,
+                // 'latitude' => -6.200000,
+            // 'longitude' => 106.816666,
+            'latitude' => -6.55580,
+            'longitude' =>  107.75997,
+            'radius' => 1000,
         ]);
 
         // Set Jam Kerja Default

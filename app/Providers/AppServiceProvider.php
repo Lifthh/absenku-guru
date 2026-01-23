@@ -20,12 +20,9 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        // 1. Paksa skema URL ke HTTPS
-        URL::forceScheme('https');
-
-        // 2. Solusi "Pukul Rata": Paksa semua link yang dibuat Laravel jadi HTTPS
-        if (env('APP_ENV') !== 'local') {
-            $this->app['request']->server->set('HTTPS', true);
+        if ($this->app->environment('production')) {
+            // Hanya paksa HTTPS di hosting / production
+            URL::forceScheme('https');
         }
     }
 }

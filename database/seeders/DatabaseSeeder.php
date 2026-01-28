@@ -69,8 +69,8 @@ class DatabaseSeeder extends Seeder
 
         // Set Jam Kerja Default
         JamKerja::create([
-            'jam_masuk' => '13:52:00',
-            'jam_pulang' => '15:40:00',
+            'jam_masuk' => '07:52:00',
+            'jam_pulang' => '07:40:00',
             'batas_absen_masuk' => '22:00:00',
             'batas_absen_pulang' => '23:00:00',
         ]);
